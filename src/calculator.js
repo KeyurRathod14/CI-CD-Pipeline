@@ -1,5 +1,4 @@
 function add(a, b) {
-  const unusedResult = 0;
   return a + b;
 }
 
